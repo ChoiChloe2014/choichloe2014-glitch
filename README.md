@@ -1,4 +1,4 @@
-### Hi there
+### 🅗🅘 🅣🅗🅔🅡🅔!
 
 - 🔭 I’m currently working to apply for boarding school, studying for SSAT and preparing for interviews.
 - 🌱 I’m currently learning python and how to use AI API:
